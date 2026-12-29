@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import subprocess
-import sys
 from pathlib import Path
 
 from PIL import Image
@@ -24,6 +24,14 @@ PUBLISHER_DISPLAY_NAME = "lpf"
 APP_DISPLAY_NAME = "超级转换平台"
 APP_DESCRIPTION = "本地全能文件格式转换、轻量预览与文件管理桌面平台"
 PACKAGE_VERSION = "1.6.1.0"
+
+INVALID_MSIX_CHARS = re.compile(r'[#%?*"<>|:\[\]]')
+RESERVED_OPC_NAMES = {
+    "[content_types].xml",
+    "appxblockmap.xml",
+    "appxsignature.p7x",
+    "appxmanifest.xml",
+}
 
 MANIFEST_TEMPLATE = """<?xml version="1.0" encoding="utf-8"?>
 <Package
@@ -109,6 +117,43 @@ def generate_msix_assets(assets_dir: Path) -> None:
         _render_asset(src_img, w, h, assets_dir / filename)
 
 
+def sanitize_msix_payload(app_dir: Path) -> list[str]:
+    """Remove files/folders with OPC/MSIX-illegal names (e.g. python-docx's [Content_Types].xml)."""
+    removed: list[str] = []
+
+    # 1. Remove unused unpacked Office template directories bundled by python-docx / python-pptx
+    for folder_name in ("default-docx-template", "default-pptx-template"):
+        for folder in list(app_dir.rglob(folder_name)):
+            if folder.is_dir():
+                rel = folder.relative_to(app_dir).as_posix()
+                shutil.rmtree(folder)
+                removed.append(f"dir: {rel}")
+
+    # 2. Remove any remaining files whose names violate MSIX / OPC naming rules
+    for item in sorted(app_dir.rglob("*"), reverse=True):
+        if not item.exists():
+            continue
+        name = item.name
+        lower = name.lower()
+        is_bad = (
+            lower in RESERVED_OPC_NAMES
+            or bool(INVALID_MSIX_CHARS.search(name))
+            or name.endswith(".")
+            or name.endswith(" ")
+            or name.startswith(" ")
+        )
+        if is_bad:
+            rel = item.relative_to(app_dir).as_posix()
+            if item.is_dir():
+                shutil.rmtree(item)
+                removed.append(f"dir: {rel}")
+            else:
+                item.unlink()
+                removed.append(f"file: {rel}")
+
+    return removed
+
+
 def find_makeappx() -> Path | None:
     found = shutil.which("makeappx") or shutil.which("MakeAppx.exe")
     if found:
@@ -135,7 +180,13 @@ def stage_msix(version: str = PACKAGE_VERSION, copy_app: bool = True) -> Path:
                 f"Frozen PyInstaller directory not found: {DIST_DIR}. "
                 "Run PyInstaller first."
             )
-        shutil.copytree(DIST_DIR, STAGE_DIR / "app")
+        app_target = STAGE_DIR / "app"
+        shutil.copytree(DIST_DIR, app_target)
+        removed = sanitize_msix_payload(app_target)
+        if removed:
+            print("  -> Cleaned MSIX-incompatible entries:")
+            for entry in removed:
+                print(f"     - {entry}")
 
     generate_msix_assets(STAGE_DIR / "Assets")
 
