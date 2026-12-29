@@ -1,0 +1,67 @@
+{
+  "images": {
+    "jpg": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.jpg",
+    "png": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample_alpha.png",
+    "webp": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.webp",
+    "bmp": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.bmp",
+    "tiff": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.tiff",
+    "gif": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.gif",
+    "ico": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.ico",
+    "svg": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.svg",
+    "avif": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.avif",
+    "heic": "/working_dir/c_4c32cefa88917c46/tests/samples/images/sample.heic"
+  },
+  "pdf": {
+    "pdf_text": "/working_dir/c_4c32cefa88917c46/tests/samples/pdf/sample_text.pdf",
+    "pdf_multipage": "/working_dir/c_4c32cefa88917c46/tests/samples/pdf/sample_multipage.pdf",
+    "pdf_scanned": "/working_dir/c_4c32cefa88917c46/tests/samples/pdf/sample_scanned.pdf",
+    "pdf_encrypted": "/working_dir/c_4c32cefa88917c46/tests/samples/pdf/sample_encrypted.pdf"
+  },
+  "office": {
+    "docx": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.docx",
+    "xlsx": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.xlsx",
+    "pptx": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.pptx",
+    "csv": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.csv",
+    "rtf": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.rtf",
+    "md": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.md",
+    "html": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.html",
+    "txt": "/working_dir/c_4c32cefa88917c46/tests/samples/office/sample.txt"
+  },
+  "media": {
+    "wav": "/working_dir/c_4c32cefa88917c46/tests/samples/media/sample.wav",
+    "mp3": "/working_dir/c_4c32cefa88917c46/tests/samples/media/sample.mp3",
+    "mp4": "/working_dir/c_4c32cefa88917c46/tests/samples/media/sample.mp4"
+  },
+  "archives": {
+    "zip": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample.zip",
+    "7z": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample.7z",
+    "tar": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample.tar",
+    "tar_gz": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample.tar.gz",
+    "zip_empty": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample_empty.zip",
+    "zip_password": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample_password.zip",
+    "zip_nested": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample_nested.zip",
+    "zip_corrupt": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample_corrupt.zip",
+    "zip_slip": "/working_dir/c_4c32cefa88917c46/tests/samples/archives/sample_zipslip.zip"
+  },
+  "pro": {
+    "obj": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.obj",
+    "stl": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.stl",
+    "glb": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.glb",
+    "ply": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.ply",
+    "epub": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.epub",
+    "ttf": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.ttf",
+    "json": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.json",
+    "xml": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.xml",
+    "yaml": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.yaml",
+    "parquet": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.parquet",
+    "sqlite": "/working_dir/c_4c32cefa88917c46/tests/samples/pro/sample.sqlite"
+  },
+  "edge": {
+    "zh_txt": "/working_dir/c_4c32cefa88917c46/tests/samples/edge/中文测试_报告.txt",
+    "zh_png": "/working_dir/c_4c32cefa88917c46/tests/samples/edge/中文图片_样本.png",
+    "special_png": "/working_dir/c_4c32cefa88917c46/tests/samples/edge/sample (v2) [test] #1.png",
+    "empty_png": "/working_dir/c_4c32cefa88917c46/tests/samples/edge/empty_0bytes.png",
+    "corrupt_jpg": "/working_dir/c_4c32cefa88917c46/tests/samples/edge/corrupt_fake.jpg"
+  },
+  "total_files": 50
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>帮助中心 — Universal Converter</title>
+  <meta name="description" content="Universal Converter 安装指南、外部依赖配置、常见错误码说明与问题排查文档。">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo.svg" alt="Universal Converter Logo">
+        <span>Universal Converter</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能介绍</a>
+        <a href="download.html">下载与校验</a>
+        <a class="active" href="help.html">帮助中心</a>
+        <a href="legal.html">隐私与许可</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>帮助中心与排查指南</h1>
+    <p class="section-sub">完整 14 章操作指南请参阅随项目附带的 <code>docs/user-manual.md</code>。</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>1. 安装与首次启动</h3>
+        <p>Windows 用户运行 Setup 安装程序或解压 Portable 便携包即可使用；源码运行环境执行 <code>pip install -e .</code> 后运行 <code>universal-converter</code>。</p>
+      </div>
+      <div class="card">
+        <h3>2. 可选外部引擎配置</h3>
+        <p>在软件左侧进入“引擎与依赖管理”页面可一键检测 FFmpeg、LibreOffice、Pandoc、7-Zip、Tesseract、Calibre 与 Blender 的可用状态，并自定义可执行文件路径。</p>
+      </div>
+      <div class="card">
+        <h3>3. 常见错误码速查</h3>
+        <p><code>UNSUPPORTED_ROUTE</code>：两种格式无合理转换路径；<code>MISSING_DEPENDENCY</code>：缺少必需外部 CLI 引擎；<code>INPUT_CORRUPT</code>：源文件损坏或扩展名与实际魔数严重不符。</p>
+      </div>
+      <div class="card">
+        <h3>4. 反馈问题与脱敏诊断</h3>
+        <p>在桌面端“授权、更新与反馈”页面中填写问题描述并点击“生成脱敏预览”，系统会自动隐藏用户名路径、邮箱与密码，且绝不附带原始用户文件。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Universal Converter Team · v1.3.0</span>
+      <span><a href="index.html">返回首页</a> · <a href="legal.html">隐私与许可</a></span>
+    </div>
+  </footer>
+</body>
+</html>

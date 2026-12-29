@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+release/
+build/UniversalConverter/
+data/
+*.log
+launch_silent.vbs

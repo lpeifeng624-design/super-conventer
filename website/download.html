@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>下载与校验 — Universal Converter</title>
+  <meta name="description" content="查看 Universal Converter v1.3.0 真实构建产物、SHA-256 校验值、Windows CI 构建状态与系统要求。">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo.svg" alt="Universal Converter Logo">
+        <span>Universal Converter</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能介绍</a>
+        <a class="active" href="download.html">下载与校验</a>
+        <a href="help.html">帮助中心</a>
+        <a href="legal.html">隐私与许可</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>下载与完整性校验</h1>
+    <p class="section-sub">当前版本：<strong id="latest-version-label">v1.3.0 (stable)</strong>。本页面严格读取 <code>releases.json</code> 真实构建清单，不展示虚构下载计数或失效链接。</p>
+
+    <div id="release-manifest-container">
+      <p>正在加载真实发布清单…</p>
+    </div>
+
+    <div class="grid-2" style="margin-top:28px;">
+      <div class="card">
+        <h3>系统要求</h3>
+        <p>Windows 10 / 11 (64-bit) 或 Linux x86_64；建议至少 4 GB 内存与 1 GB 可用磁盘空间。音视频与高级文档转换按需使用本机 FFmpeg、LibreOffice、Pandoc 等可选外部引擎。</p>
+      </div>
+      <div class="card">
+        <h3>如何校验下载文件（SHA-256）</h3>
+        <div class="code-block">Windows PowerShell: Get-FileHash .\UniversalConverter-Setup-1.3.0-x64.exe -Algorithm SHA256<br>Linux: sha256sum UniversalConverter-Portable-linux-x86_64.zip</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Universal Converter Team · v1.3.0</span>
+      <span><a href="help.html">安装与依赖帮助</a> · <a href="legal.html">隐私与许可</a></span>
+    </div>
+  </footer>
+</body>
+</html>

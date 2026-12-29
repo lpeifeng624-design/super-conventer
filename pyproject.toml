@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-converter"
+version = "1.6.0"
+description = "Universal Converter — 插件化全能本地文件格式转换桌面平台"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Universal Converter Team" }
+]
+dependencies = [
+    "PySide6>=6.7.0",
+    "Pillow>=10.4.0",
+    "pillow-heif>=0.18.0",
+    "pillow-avif-plugin>=1.4.0",
+    "cairosvg>=2.7.0",
+    "PyMuPDF>=1.24.0",
+    "pypdf>=5.0.0",
+    "pdf2docx>=0.5.8",
+    "pdfplumber>=0.11.0",
+    "reportlab>=4.2.0",
+    "python-docx>=1.2.0",
+    "openpyxl>=3.1.0",
+    "python-pptx>=1.0.0",
+    "rapidocr-onnxruntime>=1.3.0",
+    "PyYAML>=6.0",
+    "markdown>=3.6",
+    "beautifulsoup4>=4.12.0",
+    "html2text>=2024.2.26",
+    "defusedxml>=0.7.1",
+    "chardet>=5.2.0",
+    "lxml>=5.2.0",
+    "mutagen>=1.47.0",
+    "py7zr>=0.22.0",
+    "pyzipper>=0.3.6",
+    "trimesh>=4.4.0",
+    "EbookLib>=0.18",
+    "fonttools>=4.50.0",
+    "brotli>=1.2.0",
+    "pandas>=2.1.0",
+    "pyarrow>=15.0.0",
+    "fastavro>=1.9.0",
+    "tomli-w>=1.0.0",
+    "cryptography>=41.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "fastapi>=0.110.0",
+    "httpx>=0.27.0",
+]
+build = [
+    "pyinstaller>=6.10.0",
+]
+
+[project.scripts]
+universal-converter = "universal_converter.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"

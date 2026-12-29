@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Universal Converter Logo">
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="#0067C0"/>
+  <rect x="34" y="34" width="188" height="188" rx="32" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4"/>
+  <!-- Left file block -->
+  <rect x="58" y="72" width="56" height="72" rx="10" fill="#FFFFFF"/>
+  <rect x="70" y="92" width="32" height="6" rx="3" fill="#0067C0"/>
+  <rect x="70" y="106" width="24" height="6" rx="3" fill="#64748B"/>
+  <!-- Right file block -->
+  <rect x="142" y="112" width="56" height="72" rx="10" fill="#E0F2FE"/>
+  <rect x="154" y="132" width="32" height="6" rx="3" fill="#0067C0"/>
+  <rect x="154" y="146" width="24" height="6" rx="3" fill="#0284C7"/>
+  <!-- Clean conversion arrows -->
+  <path d="M124 88 H164 L154 78 M164 88 L154 98" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 168 H92 L102 158 M92 168 L102 178" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

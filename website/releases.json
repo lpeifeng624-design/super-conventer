@@ -1,0 +1,35 @@
+{
+  "app_name": "Universal Converter",
+  "version": "1.6.0",
+  "channel": "stable",
+  "release_date": "2026-12-28",
+  "code_signing_status": "未签名（待采购 EV/OV Authenticode 证书并配置 CI Secrets）",
+  "windows_installer_status": "已配置 GitHub Actions (windows-latest) 自动构建 UniversalConverter-Setup.exe 与 UniversalConverter-Portable.zip；当前 Linux 构建环境仅生成了 Linux x86_64 便携包。",
+  "artifacts": [
+    {
+      "filename": "UniversalConverter-Portable-linux-x86_64.zip",
+      "platform": "Linux x86_64 (便携包)",
+      "package_type": "portable",
+      "size_bytes": 568611746,
+      "size_mb": 542.27,
+      "sha256": "4e7e25a2f9f6163898e779095b3544a294c6f7d3d466b241a3c0233c0349498b",
+      "available_locally": true,
+      "download_path": "../release/UniversalConverter-Portable-linux-x86_64.zip",
+      "signature_status": "待配置真实 Windows Authenticode 代码签名证书（当前提供 SHA-256 与参考服务端 Ed25519 验签）"
+    }
+  ],
+  "planned_windows_artifacts": [
+    {
+      "filename": "UniversalConverter-Setup-1.6.0-x64.exe",
+      "platform": "Windows 10/11 (64-bit)",
+      "package_type": "installer",
+      "status": "需在 GitHub Actions windows-latest Runner 上触发 v1.3.0 标签构建"
+    },
+    {
+      "filename": "UniversalConverter-Portable-1.6.0-win64.zip",
+      "platform": "Windows 10/11 (64-bit) 免安装便携版",
+      "package_type": "portable",
+      "status": "需在 GitHub Actions windows-latest Runner 上触发 v1.3.0 标签构建"
+    }
+  ]
+}

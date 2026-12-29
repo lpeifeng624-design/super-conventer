@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<records>
+  <item id="1"><engine>pillow_image</engine><score>99.2</score></item>
+  <item id="2"><engine>pdf_engine</engine><score>96.5</score></item>
+</records>

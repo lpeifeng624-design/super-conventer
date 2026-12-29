@@ -1,0 +1,29 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        '080404B0',
+        [StringStruct('CompanyName', 'Universal Converter Team'),
+        StringStruct('FileDescription', 'Universal Converter 全能本地文件格式转换平台'),
+        StringStruct('FileVersion', '1.0.0-rc1'),
+        StringStruct('InternalName', 'UniversalConverter'),
+        StringStruct('LegalCopyright', 'Copyright (c) 2026 Universal Converter Team'),
+        StringStruct('OriginalFilename', 'UniversalConverter.exe'),
+        StringStruct('ProductName', 'Universal Converter'),
+        StringStruct('ProductVersion', '1.0.0-rc1')])
+      ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)

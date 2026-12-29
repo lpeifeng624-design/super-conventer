@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>功能介绍 — Universal Converter</title>
+  <meta name="description" content="查看 Universal Converter 覆盖图片、PDF/OCR、办公文档、音视频、压缩包、3D 模型、电子书、字体、专业数据与自动化工作流的完整真实功能列表。">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo.svg" alt="Universal Converter Logo">
+        <span>Universal Converter</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a class="active" href="features.html">功能介绍</a>
+        <a href="download.html">下载与校验</a>
+        <a href="help.html">帮助中心</a>
+        <a href="legal.html">隐私与许可</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>真实功能矩阵（8 大处理域）</h1>
+    <p class="section-sub">所有引擎均通过统一调度中心注册，支持自动探测本机可选外部依赖（如 FFmpeg、LibreOffice、Pandoc、7-Zip、Calibre、Blender）。</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>1. 图片格式转换与处理</h3>
+        <p>支持 PNG、JPG、WEBP、BMP、TIFF、GIF、ICO、HEIC/HEIF、AVIF、SVG（光栅化）互转，以及质量压缩、尺寸缩放与 EXIF 方向校正。</p>
+      </div>
+      <div class="card">
+        <h3>2. PDF 工具与离线 OCR</h3>
+        <p>支持 PDF 与图片、DOCX、TXT、HTML 互转，PDF 合并、拆分、页面重排、水印、加密/解密，以及基于 RapidOCR 的本地中文/英文文字识别。</p>
+      </div>
+      <div class="card">
+        <h3>3. 办公文档、表格与演示文稿</h3>
+        <p>覆盖 DOCX、ODT、RTF、HTML、Markdown、TXT，XLSX、ODS、CSV、TSV、JSON，以及 PPTX、ODP、PDF 导出（结合 python-docx/openpyxl/python-pptx 与 LibreOffice/Pandoc）。</p>
+      </div>
+      <div class="card">
+        <h3>4. 音视频转换与压缩归档</h3>
+        <p>基于 FFmpeg/FFprobe 与 Mutagen 的音频（MP3/WAV/FLAC/AAC/OGG/M4A）与视频（MP4/MKV/WEBM/AVI/MOV/GIF）转码与音频提取；支持 ZIP/7Z/TAR/GZ/BZ2/XZ 解压与打包。</p>
+      </div>
+      <div class="card">
+        <h3>5. 3D 模型、电子书与字体</h3>
+        <p>基于 Trimesh 的 OBJ/STL/GLTF/GLB/PLY/OFF/3MF 网格转换（对 CAD 格式 STEP/IGES 明确区分）；EPUB/HTML/TXT/PDF 电子书互转；TTF/OTF/WOFF/WOFF2 字体互转与子集化。</p>
+      </div>
+      <div class="card">
+        <h3>6. 专业结构化数据</h3>
+        <p>基于 Pandas/PyArrow/FastAvro 的 Parquet、Feather/Arrow、Avro、CSV、JSON、NDJSON、YAML、XML、TOML、SQLite、INI 高效转换。</p>
+      </div>
+      <div class="card">
+        <h3>7. 智能识别与批量工作流</h3>
+        <p>纯离线魔数/结构探测与推荐引擎；支持 6 套内置 DAG 工作流模板、参数校验、多策略批量调度及批量错误隔离。</p>
+      </div>
+      <div class="card">
+        <h3>8. 文件对比、自动归档与定时任务</h3>
+        <p>转换前后图片/文本/PDF/数据对比预览；基于规则的安全自动归档（支持完整回滚日志）；支持目录监控与周期性定时任务。</p>
+      </div>
+    </div>
+
+    <div class="shot-frame" style="margin-top:28px;">
+      <img src="assets/screenshots/automation.png" alt="自动归档与调度页面截图">
+      <div class="shot-caption">自动归档规则与本地定时调度界面（真实运行截图）</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Universal Converter Team · v1.3.0</span>
+      <span><a href="download.html">查看下载与校验</a> · <a href="legal.html">隐私与许可</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://universal-converter.example.org/sitemap.xml

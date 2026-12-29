@@ -1,0 +1,2513 @@
+{
+  "generated_at": "2026-12-28T16:49:10",
+  "statistics_definition": "正向通过率 = 正向实测完全通过组合数 / 正向实测总组合数（不含未测组合与负向预期拦截用例）；负向拦截率单独统计。",
+  "tested_format_count": 46,
+  "tested_formats": [
+    "7z",
+    "avif",
+    "bmp",
+    "csv",
+    "docx",
+    "epub",
+    "flac",
+    "folder",
+    "gif",
+    "glb",
+    "heic",
+    "html",
+    "ico",
+    "jpg",
+    "json",
+    "m4a",
+    "md",
+    "mkv",
+    "mp3",
+    "mp4",
+    "obj",
+    "ods",
+    "odt",
+    "ogg",
+    "parquet",
+    "pdf",
+    "ply",
+    "png",
+    "pptx",
+    "rtf",
+    "sqlite",
+    "stl",
+    "svg",
+    "tar.gz",
+    "tiff",
+    "ttf",
+    "txt",
+    "wav",
+    "webm",
+    "webp",
+    "woff",
+    "woff2",
+    "xlsx",
+    "xml",
+    "yaml",
+    "zip"
+  ],
+  "positive_total": 75,
+  "positive_passed": 75,
+  "positive_partial": 0,
+  "positive_failed": 0,
+  "positive_pass_rate_pct": 100.0,
+  "quality_pass_rate_pct": 100.0,
+  "avg_elapsed_seconds": 0.2744,
+  "negative_total": 7,
+  "negative_blocked": 7,
+  "negative_block_rate_pct": 100.0,
+  "engine_stats": {
+    "pillow_image": {
+      "total": 15,
+      "passed": 15,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "svg_cairo": {
+      "total": 2,
+      "passed": 2,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "pdf_engine": {
+      "total": 7,
+      "passed": 7,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "ocr_engine": {
+      "total": 1,
+      "passed": 1,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "word_engine": {
+      "total": 7,
+      "passed": 7,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "text_data_engine": {
+      "total": 5,
+      "passed": 5,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "spreadsheet_engine": {
+      "total": 6,
+      "passed": 6,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "presentation_engine": {
+      "total": 3,
+      "passed": 3,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "audio_engine": {
+      "total": 5,
+      "passed": 5,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "video_engine": {
+      "total": 4,
+      "passed": 4,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "archive_engine": {
+      "total": 6,
+      "passed": 6,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "model3d_engine": {
+      "total": 5,
+      "passed": 5,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "ebook_engine": {
+      "total": 3,
+      "passed": 3,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "font_engine": {
+      "total": 2,
+      "passed": 2,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    },
+    "pro_data_engine": {
+      "total": 4,
+      "passed": 4,
+      "partial": 0,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "fail_rate_pct": 0.0
+    }
+  },
+  "records": [
+    {
+      "case_id": "img_png_to_jpg",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "jpg",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0029,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 9002,
+      "quality_status": "passed",
+      "quality_score": 99.06,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 64.859,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 40.782,
+        "ssim": 0.9906
+      },
+      "attribute_losses": [
+        "目标格式 JPG 不支持透明通道，已合成背景"
+      ],
+      "warnings": [
+        "目标格式 JPG 不支持透明通道，已自动将透明区域合成到背景色上。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_webp",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "webp",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.006,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 2774,
+      "quality_status": "passed",
+      "quality_score": 94.44,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 0,
+        "non_blank_std": 79.815,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 29.323,
+        "ssim": 0.9444
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_bmp",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "bmp",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0022,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 115254,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 64.747,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [
+        "目标格式 BMP 不支持透明通道，已合成背景"
+      ],
+      "warnings": [
+        "目标格式 BMP 不支持透明通道，已自动将透明区域合成到背景色上。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_tiff",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "tiff",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0056,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 8432,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 11,
+        "non_blank_std": 80.95,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_gif",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "gif",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0042,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 2971,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "P",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 64.747,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [
+        "目标格式 GIF 不支持透明通道，已合成背景"
+      ],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_ico",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "ico",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0074,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 11710,
+      "quality_status": "passed",
+      "quality_score": 99.39,
+      "quality_metrics": {
+        "dst_width": 128,
+        "dst_height": 85,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 0,
+        "non_blank_std": 79.411,
+        "dimension_match": false,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 28.862,
+        "ssim": 0.9939
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "ICO 图标格式会自动生成标准图标尺寸（最大 256×256）。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_avif",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "avif",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0573,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 1551,
+      "quality_status": "passed",
+      "quality_score": 95.14,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 0,
+        "non_blank_std": 80.031,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 32.555,
+        "ssim": 0.9514
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_heic",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "heic",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0494,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 6039,
+      "quality_status": "passed",
+      "quality_score": 97.78,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 0,
+        "non_blank_std": 80.203,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 32.02,
+        "ssim": 0.9778
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_png_to_pdf",
+      "source_file": "images/sample_alpha.png",
+      "source_format": "png",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0054,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 2939,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 1,
+        "text_length": 0,
+        "image_count": 1,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          595.3,
+          841.9
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_jpg_to_png",
+      "source_file": "images/sample.jpg",
+      "source_format": "jpg",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0199,
+      "input_size_bytes": 8580,
+      "output_size_bytes": 20075,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 77.312,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGB",
+        "src_has_alpha": false,
+        "src_exif_tags": 2,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_webp_to_png",
+      "source_file": "images/sample.webp",
+      "source_format": "webp",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0179,
+      "input_size_bytes": 2412,
+      "output_size_bytes": 10126,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 77.556,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGB",
+        "src_has_alpha": false,
+        "src_exif_tags": 0,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_avif_to_png",
+      "source_file": "images/sample.avif",
+      "source_format": "avif",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0166,
+      "input_size_bytes": 1127,
+      "output_size_bytes": 7240,
+      "quality_status": "passed",
+      "quality_score": 100.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 77.536,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGB",
+        "src_has_alpha": false,
+        "src_exif_tags": 0,
+        "psnr_db": 100.0,
+        "ssim": 1.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_heic_to_jpg",
+      "source_file": "images/sample.heic",
+      "source_format": "heic",
+      "target_format": "jpg",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0043,
+      "input_size_bytes": 4664,
+      "output_size_bytes": 8304,
+      "quality_status": "passed",
+      "quality_score": 99.75,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 77.619,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGB",
+        "src_has_alpha": false,
+        "src_exif_tags": 2,
+        "psnr_db": 41.842,
+        "ssim": 0.9975
+      },
+      "attribute_losses": [
+        "EXIF 元数据未完整保留（源 2 项 -> 目标 0 项）"
+      ],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_svg_to_png",
+      "source_file": "images/sample.svg",
+      "source_format": "svg",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "svg_cairo"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0349,
+      "input_size_bytes": 335,
+      "output_size_bytes": 5364,
+      "quality_status": "passed",
+      "quality_score": 95.0,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 74.628
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "img_svg_to_pdf",
+      "source_file": "images/sample.svg",
+      "source_format": "svg",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "svg_cairo"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.006,
+      "input_size_bytes": 335,
+      "output_size_bytes": 6759,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 1,
+        "text_length": 23,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          180.0,
+          120.0
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pdf_to_txt",
+      "source_file": "pdf/sample_text.pdf",
+      "source_format": "pdf",
+      "target_format": "txt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0062,
+      "input_size_bytes": 1308,
+      "output_size_bytes": 182,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 177,
+        "line_count": 4,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pdf_to_docx",
+      "source_file": "pdf/sample_text.pdf",
+      "source_format": "pdf",
+      "target_format": "docx",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0373,
+      "input_size_bytes": 1308,
+      "output_size_bytes": 36899,
+      "quality_status": "passed",
+      "quality_score": 96.0,
+      "quality_metrics": {
+        "paragraph_count": 2,
+        "table_count": 0,
+        "text_length": 163,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pdf_to_html",
+      "source_file": "pdf/sample_text.pdf",
+      "source_format": "pdf",
+      "target_format": "html",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0034,
+      "input_size_bytes": 1308,
+      "output_size_bytes": 798,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 797,
+        "line_count": 14,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pdf_to_png",
+      "source_file": "pdf/sample_multipage.pdf",
+      "source_format": "pdf",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.1811,
+      "input_size_bytes": 10621,
+      "output_size_bytes": 89664,
+      "quality_status": "passed",
+      "quality_score": 95.0,
+      "quality_metrics": {
+        "dst_width": 992,
+        "dst_height": 1404,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 32.005
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pdf_to_jpg",
+      "source_file": "pdf/sample_text.pdf",
+      "source_format": "pdf",
+      "target_format": "jpg",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0124,
+      "input_size_bytes": 1308,
+      "output_size_bytes": 32625,
+      "quality_status": "passed",
+      "quality_score": 95.0,
+      "quality_metrics": {
+        "dst_width": 992,
+        "dst_height": 1404,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 16.546
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "ocr_scanned_pdf_to_txt",
+      "source_file": "pdf/sample_scanned.pdf",
+      "source_format": "pdf",
+      "target_format": "txt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "ocr_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.8017,
+      "input_size_bytes": 396886,
+      "output_size_bytes": 50,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 45,
+        "line_count": 2,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "docx_to_pdf",
+      "source_file": "office/sample.docx",
+      "source_format": "docx",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.688,
+      "input_size_bytes": 36956,
+      "output_size_bytes": 33343,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 1,
+        "text_length": 113,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          612.0,
+          792.0
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "docx_to_html",
+      "source_file": "office/sample.docx",
+      "source_format": "docx",
+      "target_format": "html",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.687,
+      "input_size_bytes": 36956,
+      "output_size_bytes": 3174,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 2946,
+        "line_count": 69,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "docx_to_md",
+      "source_file": "office/sample.docx",
+      "source_format": "docx",
+      "target_format": "md",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0107,
+      "input_size_bytes": 36956,
+      "output_size_bytes": 243,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 158,
+        "line_count": 8,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "docx_to_txt",
+      "source_file": "office/sample.docx",
+      "source_format": "docx",
+      "target_format": "txt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0085,
+      "input_size_bytes": 36956,
+      "output_size_bytes": 196,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 111,
+        "line_count": 6,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "docx_to_odt",
+      "source_file": "office/sample.docx",
+      "source_format": "docx",
+      "target_format": "odt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.686,
+      "input_size_bytes": 36956,
+      "output_size_bytes": 15486,
+      "quality_status": "passed",
+      "quality_score": 92.0,
+      "quality_metrics": {
+        "verified_by": "magic_and_container_size"
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "rtf_to_docx",
+      "source_file": "office/sample.rtf",
+      "source_format": "rtf",
+      "target_format": "docx",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.4482,
+      "input_size_bytes": 117,
+      "output_size_bytes": 4300,
+      "quality_status": "passed",
+      "quality_score": 96.0,
+      "quality_metrics": {
+        "paragraph_count": 2,
+        "table_count": 0,
+        "text_length": 61,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "md_to_html",
+      "source_file": "office/sample.md",
+      "source_format": "md",
+      "target_format": "html",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "text_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0024,
+      "input_size_bytes": 91,
+      "output_size_bytes": 522,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 513,
+        "line_count": 13,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "md_to_docx",
+      "source_file": "office/sample.md",
+      "source_format": "md",
+      "target_format": "docx",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "word_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0382,
+      "input_size_bytes": 91,
+      "output_size_bytes": 36686,
+      "quality_status": "passed",
+      "quality_score": 96.0,
+      "quality_metrics": {
+        "paragraph_count": 3,
+        "table_count": 0,
+        "text_length": 71,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "html_to_txt",
+      "source_file": "office/sample.html",
+      "source_format": "html",
+      "target_format": "txt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "text_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0028,
+      "input_size_bytes": 176,
+      "output_size_bytes": 72,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 63,
+        "line_count": 3,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "HTML 转纯文本/Markdown 前会自动移除脚本、内嵌框架与事件属性，并忽略复杂 CSS 样式。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "txt_to_pdf",
+      "source_file": "office/sample.txt",
+      "source_format": "txt",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0112,
+      "input_size_bytes": 80,
+      "output_size_bytes": 1449,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 1,
+        "text_length": 57,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          595.0,
+          842.0
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "xlsx_to_csv",
+      "source_file": "office/sample.xlsx",
+      "source_format": "xlsx",
+      "target_format": "csv",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0156,
+      "input_size_bytes": 5491,
+      "output_size_bytes": 126,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "rows": 3,
+        "cols": 4
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "CSV/TSV 仅保存纯文本表格数据，无法保留 Excel 的样式、公式逻辑、合并单元格、图片或多工作表结构。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "xlsx_to_json",
+      "source_file": "office/sample.xlsx",
+      "source_format": "xlsx",
+      "target_format": "json",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0055,
+      "input_size_bytes": 5491,
+      "output_size_bytes": 311,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "record_count": 3
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "xlsx_to_pdf",
+      "source_file": "office/sample.xlsx",
+      "source_format": "xlsx",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.5665,
+      "input_size_bytes": 5491,
+      "output_size_bytes": 12000,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 2,
+        "text_length": 118,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          595.3,
+          841.9
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "xlsx_to_ods",
+      "source_file": "office/sample.xlsx",
+      "source_format": "xlsx",
+      "target_format": "ods",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.6863,
+      "input_size_bytes": 5491,
+      "output_size_bytes": 12256,
+      "quality_status": "passed",
+      "quality_score": 92.0,
+      "quality_metrics": {
+        "verified_by": "magic_and_container_size"
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "csv_to_xlsx",
+      "source_file": "office/sample.csv",
+      "source_format": "csv",
+      "target_format": "xlsx",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0099,
+      "input_size_bytes": 77,
+      "output_size_bytes": 5043,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "sheets": 1,
+        "rows": 4,
+        "cols": 4
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "csv_to_json",
+      "source_file": "office/sample.csv",
+      "source_format": "csv",
+      "target_format": "json",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "spreadsheet_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0016,
+      "input_size_bytes": 77,
+      "output_size_bytes": 269,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "record_count": 3
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pptx_to_pdf",
+      "source_file": "office/sample.pptx",
+      "source_format": "pptx",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "presentation_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.4456,
+      "input_size_bytes": 29188,
+      "output_size_bytes": 16386,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 2,
+        "text_length": 151,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          720.0,
+          540.0
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "目标格式为静态展示，原始幻灯片动画、切换特效及特殊嵌入对象可能无法完整保留。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pptx_to_png",
+      "source_file": "office/sample.pptx",
+      "source_format": "pptx",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "presentation_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 1.6107,
+      "input_size_bytes": 29188,
+      "output_size_bytes": 77520,
+      "quality_status": "passed",
+      "quality_score": 95.0,
+      "quality_metrics": {
+        "dst_width": 1500,
+        "dst_height": 1125,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 27.019
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "目标格式为静态展示，原始幻灯片动画、切换特效及特殊嵌入对象可能无法完整保留。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "pptx_to_html",
+      "source_file": "office/sample.pptx",
+      "source_format": "pptx",
+      "target_format": "html",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "presentation_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0066,
+      "input_size_bytes": 29188,
+      "output_size_bytes": 685,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 673,
+        "line_count": 1,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "目标格式为静态展示，原始幻灯片动画、切换特效及特殊嵌入对象可能无法完整保留。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "wav_to_mp3",
+      "source_file": "media/sample.wav",
+      "source_format": "wav",
+      "target_format": "mp3",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "audio_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2837,
+      "input_size_bytes": 132344,
+      "output_size_bytes": 37660,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "mp3",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.541,
+        "bit_rate": 195480,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.0412
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "无损音频 WAV 转为有损格式 MP3 会产生不可逆的高频细节与动态损失。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "wav_to_flac",
+      "source_file": "media/sample.wav",
+      "source_format": "wav",
+      "target_format": "flac",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "audio_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2295,
+      "input_size_bytes": 132344,
+      "output_size_bytes": 30618,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "flac",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.5,
+        "bit_rate": 163296,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "wav_to_ogg",
+      "source_file": "media/sample.wav",
+      "source_format": "wav",
+      "target_format": "ogg",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "audio_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2877,
+      "input_size_bytes": 132344,
+      "output_size_bytes": 9574,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "vorbis",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.5,
+        "bit_rate": 51061,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "无损音频 WAV 转为有损格式 OGG 会产生不可逆的高频细节与动态损失。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "wav_to_m4a",
+      "source_file": "media/sample.wav",
+      "source_format": "wav",
+      "target_format": "m4a",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "audio_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2983,
+      "input_size_bytes": 132344,
+      "output_size_bytes": 27010,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "aac",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.5,
+        "bit_rate": 144053,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "无损音频 WAV 转为有损格式 M4A 会产生不可逆的高频细节与动态损失。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "mp3_to_wav",
+      "source_file": "media/sample.mp3",
+      "source_format": "mp3",
+      "target_format": "wav",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "audio_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2698,
+      "input_size_bytes": 25121,
+      "output_size_bytes": 132378,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "pcm_s16le",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.5,
+        "bit_rate": 706016,
+        "src_duration_sec": 1.541,
+        "duration_delta_sec": 0.0412
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "有损音频 MP3 转为无损格式 WAV 仅改变封装/编码方式，无法恢复原始已丢失的音质。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "mp4_to_mkv",
+      "source_file": "media/sample.mp4",
+      "source_format": "mp4",
+      "target_format": "mkv",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "video_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.4213,
+      "input_size_bytes": 25178,
+      "output_size_bytes": 33032,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "video_codec": "h264",
+        "width": 320,
+        "height": 240,
+        "fps": "24/1",
+        "audio_stream_count": 1,
+        "audio_codec": "aac",
+        "duration_sec": 1.532,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.032
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "mp4_to_webm",
+      "source_file": "media/sample.mp4",
+      "source_format": "mp4",
+      "target_format": "webm",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "video_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.4474,
+      "input_size_bytes": 25178,
+      "output_size_bytes": 40541,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "video_codec": "vp9",
+        "width": 320,
+        "height": 240,
+        "fps": "24/1",
+        "audio_stream_count": 1,
+        "audio_codec": "opus",
+        "duration_sec": 1.517,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.017
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "mp4_to_mp3",
+      "source_file": "media/sample.mp4",
+      "source_format": "mp4",
+      "target_format": "mp3",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "video_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.2771,
+      "input_size_bytes": 25178,
+      "output_size_bytes": 37763,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "codec": "mp3",
+        "sample_rate": 44100,
+        "channels": 1,
+        "duration_sec": 1.541,
+        "bit_rate": 196015,
+        "src_duration_sec": 1.5,
+        "duration_delta_sec": 0.0412
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "mp4_to_png",
+      "source_file": "media/sample.mp4",
+      "source_format": "mp4",
+      "target_format": "png",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "video_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.1651,
+      "input_size_bytes": 25178,
+      "output_size_bytes": 15195,
+      "quality_status": "passed",
+      "quality_score": 95.0,
+      "quality_metrics": {
+        "dst_width": 320,
+        "dst_height": 240,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 124.447
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "zip_to_folder",
+      "source_file": "archives/sample.zip",
+      "source_format": "zip",
+      "target_format": "folder",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0026,
+      "input_size_bytes": 319,
+      "output_size_bytes": 75,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "extracted_file_count": 2
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "zip_to_7z",
+      "source_file": "archives/sample.zip",
+      "source_format": "zip",
+      "target_format": "7z",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0093,
+      "input_size_bytes": 319,
+      "output_size_bytes": 342,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "member_count": 1
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "zip_to_tar_gz",
+      "source_file": "archives/sample.zip",
+      "source_format": "zip",
+      "target_format": "tar.gz",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0022,
+      "input_size_bytes": 319,
+      "output_size_bytes": 434,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "member_count": 1
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "7z_to_zip",
+      "source_file": "archives/sample.7z",
+      "source_format": "7z",
+      "target_format": "zip",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0016,
+      "input_size_bytes": 182,
+      "output_size_bytes": 290,
+      "quality_status": "passed",
+      "quality_score": 99.0,
+      "quality_metrics": {
+        "member_count": 1,
+        "crc_ok": true
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "tar_gz_to_zip",
+      "source_file": "archives/sample.tar.gz",
+      "source_format": "tar.gz",
+      "target_format": "zip",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0015,
+      "input_size_bytes": 230,
+      "output_size_bytes": 357,
+      "quality_status": "passed",
+      "quality_score": 99.0,
+      "quality_metrics": {
+        "member_count": 1,
+        "crc_ok": true
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "zip_password_to_folder",
+      "source_file": "archives/sample_password.zip",
+      "source_format": "zip",
+      "target_format": "folder",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "archive_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0045,
+      "input_size_bytes": 196,
+      "output_size_bytes": 26,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "extracted_file_count": 1
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "obj_to_stl",
+      "source_file": "pro/sample.obj",
+      "source_format": "obj",
+      "target_format": "stl",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "model3d_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0105,
+      "input_size_bytes": 9779,
+      "output_size_bytes": 16084,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "dst_vertices": 162,
+        "dst_faces": 320,
+        "dst_bbox_extents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "dst_has_normals": true,
+        "dst_has_uv": false,
+        "src_vertices": 162,
+        "src_faces": 320,
+        "faces_match": true,
+        "bbox_max_rel_diff": 0.0
+      },
+      "attribute_losses": [
+        "STL 格式仅保存三角网格几何，不包含材质、贴图与 UV 坐标"
+      ],
+      "warnings": [
+        "OBJ → STL：STL 不支持完整材质、纹理与场景层级，将仅保留几何网格。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "obj_to_glb",
+      "source_file": "pro/sample.obj",
+      "source_format": "obj",
+      "target_format": "glb",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "model3d_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0087,
+      "input_size_bytes": 9779,
+      "output_size_bytes": 6460,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "dst_vertices": 162,
+        "dst_faces": 320,
+        "dst_bbox_extents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "dst_has_normals": true,
+        "dst_has_uv": false,
+        "src_vertices": 162,
+        "src_faces": 320,
+        "faces_match": true,
+        "bbox_max_rel_diff": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "obj_to_ply",
+      "source_file": "pro/sample.obj",
+      "source_format": "obj",
+      "target_format": "ply",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "model3d_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0089,
+      "input_size_bytes": 9779,
+      "output_size_bytes": 6319,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "dst_vertices": 162,
+        "dst_faces": 320,
+        "dst_bbox_extents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "dst_has_normals": true,
+        "dst_has_uv": false,
+        "src_vertices": 162,
+        "src_faces": 320,
+        "faces_match": true,
+        "bbox_max_rel_diff": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "OBJ → PLY：PLY 不支持完整材质、纹理与场景层级，将仅保留几何网格。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "glb_to_obj",
+      "source_file": "pro/sample.glb",
+      "source_format": "glb",
+      "target_format": "obj",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "model3d_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0083,
+      "input_size_bytes": 6472,
+      "output_size_bytes": 9793,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "dst_vertices": 162,
+        "dst_faces": 320,
+        "dst_bbox_extents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "dst_has_normals": true,
+        "dst_has_uv": false,
+        "src_vertices": 162,
+        "src_faces": 320,
+        "faces_match": true,
+        "bbox_max_rel_diff": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "GLB → OBJ：目标格式不支持骨骼、蒙皮、动画、相机与灯光信息。",
+        "GLB → OBJ：将导出网格与配套材质/纹理，但 PBR 金属度/粗糙度等高级着色参数可能部分简化。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "stl_to_glb",
+      "source_file": "pro/sample.stl",
+      "source_format": "stl",
+      "target_format": "glb",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "model3d_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0076,
+      "input_size_bytes": 16084,
+      "output_size_bytes": 6952,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "dst_vertices": 162,
+        "dst_faces": 320,
+        "dst_bbox_extents": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "dst_has_normals": true,
+        "dst_has_uv": false,
+        "src_vertices": 162,
+        "src_faces": 320,
+        "faces_match": true,
+        "bbox_max_rel_diff": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "STL → GLB：STL 仅包含三角面几何信息，转换后无法凭空恢复原始材质与纹理。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "epub_to_html",
+      "source_file": "pro/sample.epub",
+      "source_format": "epub",
+      "target_format": "html",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "ebook_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0095,
+      "input_size_bytes": 2244,
+      "output_size_bytes": 681,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 621,
+        "line_count": 18,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "epub_to_txt",
+      "source_file": "pro/sample.epub",
+      "source_format": "epub",
+      "target_format": "txt",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "ebook_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0051,
+      "input_size_bytes": 2244,
+      "output_size_bytes": 142,
+      "quality_status": "passed",
+      "quality_score": 97.0,
+      "quality_metrics": {
+        "text_length": 81,
+        "line_count": 5,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "epub_to_docx",
+      "source_file": "pro/sample.epub",
+      "source_format": "epub",
+      "target_format": "docx",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "ebook_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.034,
+      "input_size_bytes": 2244,
+      "output_size_bytes": 36763,
+      "quality_status": "passed",
+      "quality_score": 96.0,
+      "quality_metrics": {
+        "paragraph_count": 5,
+        "table_count": 0,
+        "text_length": 96,
+        "garbled_ratio": 0.0
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "ttf_to_woff",
+      "source_file": "pro/sample.ttf",
+      "source_format": "ttf",
+      "target_format": "woff",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "font_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.1451,
+      "input_size_bytes": 759720,
+      "output_size_bytes": 379400,
+      "quality_status": "passed",
+      "quality_score": 99.0,
+      "quality_metrics": {
+        "dst_glyph_count": 6253,
+        "src_glyph_count": 6253,
+        "glyph_count_match": true
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "字体封装转换将完整保留原始版权与许可声明，但不同浏览器的渲染微调（Hinting）可能略有差异。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "ttf_to_woff2",
+      "source_file": "pro/sample.ttf",
+      "source_format": "ttf",
+      "target_format": "woff2",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "font_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 2.3503,
+      "input_size_bytes": 759720,
+      "output_size_bytes": 258756,
+      "quality_status": "passed",
+      "quality_score": 99.0,
+      "quality_metrics": {
+        "dst_glyph_count": 6253,
+        "src_glyph_count": 6253,
+        "glyph_count_match": true
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "字体封装转换将完整保留原始版权与许可声明，但不同浏览器的渲染微调（Hinting）可能略有差异。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "json_to_yaml",
+      "source_file": "pro/sample.json",
+      "source_format": "json",
+      "target_format": "yaml",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "text_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0034,
+      "input_size_bytes": 270,
+      "output_size_bytes": 178,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "record_count": 3
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "json_to_xml",
+      "source_file": "pro/sample.json",
+      "source_format": "json",
+      "target_format": "xml",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "text_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0021,
+      "input_size_bytes": 270,
+      "output_size_bytes": 406,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "root_tag": "root",
+        "child_count": 3
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "json_to_parquet",
+      "source_file": "pro/sample.json",
+      "source_format": "json",
+      "target_format": "parquet",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pro_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0379,
+      "input_size_bytes": 270,
+      "output_size_bytes": 2759,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "rows": 3,
+        "cols": 4
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "json_to_sqlite",
+      "source_file": "pro/sample.json",
+      "source_format": "json",
+      "target_format": "sqlite",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pro_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0037,
+      "input_size_bytes": 270,
+      "output_size_bytes": 8192,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "table_count": 1,
+        "first_table_rows": 3
+      },
+      "attribute_losses": [],
+      "warnings": [
+        "JSON → SQLITE：扁平表格无法完整保留复杂多层嵌套对象与数组，将按展开策略扁平化或转为 JSON 字符串。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "parquet_to_csv",
+      "source_file": "pro/sample.parquet",
+      "source_format": "parquet",
+      "target_format": "csv",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pro_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0049,
+      "input_size_bytes": 2759,
+      "output_size_bytes": 99,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "rows": 3,
+        "cols": 4
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "sqlite_to_json",
+      "source_file": "pro/sample.sqlite",
+      "source_format": "sqlite",
+      "target_format": "json",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pro_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0026,
+      "input_size_bytes": 8192,
+      "output_size_bytes": 249,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "record_count": 3
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "yaml_to_json",
+      "source_file": "pro/sample.yaml",
+      "source_format": "yaml",
+      "target_format": "json",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "text_data_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0017,
+      "input_size_bytes": 88,
+      "output_size_bytes": 141,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "record_count": 2
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "edge_zh_txt_to_pdf",
+      "source_file": "edge/中文测试_报告.txt",
+      "source_format": "txt",
+      "target_format": "pdf",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pdf_engine"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0099,
+      "input_size_bytes": 62,
+      "output_size_bytes": 1402,
+      "quality_status": "passed",
+      "quality_score": 98.0,
+      "quality_metrics": {
+        "page_count": 1,
+        "text_length": 26,
+        "image_count": 0,
+        "garbled_ratio": 0.0,
+        "page_size_pt": [
+          595.0,
+          842.0
+        ]
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "edge_zh_png_to_webp",
+      "source_file": "edge/中文图片_样本.png",
+      "source_format": "png",
+      "target_format": "webp",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0061,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 2774,
+      "quality_status": "passed",
+      "quality_score": 94.44,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGBA",
+        "dst_has_alpha": true,
+        "dst_exif_tags": 0,
+        "non_blank_std": 79.815,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 29.323,
+        "ssim": 0.9444
+      },
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "edge_special_png_to_jpg",
+      "source_file": "edge/sample (v2) [test] #1.png",
+      "source_format": "png",
+      "target_format": "jpg",
+      "expected_outcome": "pass",
+      "engine_chain": [
+        "pillow_image"
+      ],
+      "status": "passed",
+      "elapsed_seconds": 0.0027,
+      "input_size_bytes": 1139,
+      "output_size_bytes": 9002,
+      "quality_status": "passed",
+      "quality_score": 99.06,
+      "quality_metrics": {
+        "dst_width": 240,
+        "dst_height": 160,
+        "dst_mode": "RGB",
+        "dst_has_alpha": false,
+        "dst_exif_tags": 0,
+        "non_blank_std": 64.859,
+        "dimension_match": true,
+        "src_width": 240,
+        "src_height": 160,
+        "src_mode": "RGBA",
+        "src_has_alpha": true,
+        "src_exif_tags": 0,
+        "psnr_db": 40.782,
+        "ssim": 0.9906
+      },
+      "attribute_losses": [
+        "目标格式 JPG 不支持透明通道，已合成背景"
+      ],
+      "warnings": [
+        "目标格式 JPG 不支持透明通道，已自动将透明区域合成到背景色上。"
+      ],
+      "error_code": "",
+      "error_message": ""
+    },
+    {
+      "case_id": "neg_empty_png",
+      "source_file": "edge/empty_0bytes.png",
+      "source_format": "png",
+      "target_format": "jpg",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0002,
+      "input_size_bytes": 0,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "INVALID_INPUT_FORMAT",
+      "error_message": "输入文件为空（0 字节）：empty_0bytes.png"
+    },
+    {
+      "case_id": "neg_corrupt_jpg",
+      "source_file": "edge/corrupt_fake.jpg",
+      "source_format": "jpg",
+      "target_format": "png",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0009,
+      "input_size_bytes": 32,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "UNKNOWN_ERROR",
+      "error_message": "无法读取或解析源图像（corrupt_fake.jpg）：Truncated File Read"
+    },
+    {
+      "case_id": "neg_corrupt_zip",
+      "source_file": "archives/sample_corrupt.zip",
+      "source_format": "zip",
+      "target_format": "folder",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0009,
+      "input_size_bytes": 32,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "INVALID_INPUT_FORMAT",
+      "error_message": "ZIP 压缩包损坏或无法解压：File is not a zip file"
+    },
+    {
+      "case_id": "neg_zipslip_security",
+      "source_file": "archives/sample_zipslip.zip",
+      "source_format": "zip",
+      "target_format": "folder",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0008,
+      "input_size_bytes": 157,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "INVALID_INPUT_FORMAT",
+      "error_message": "检测到路径穿越攻击（ZIP Slip），已拦截：../../evil_escape.txt"
+    },
+    {
+      "case_id": "neg_unsupported_wav_to_stl",
+      "source_file": "media/sample.wav",
+      "source_format": "wav",
+      "target_format": "stl",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0357,
+      "input_size_bytes": 132344,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "UNSUPPORTED_CONVERSION",
+      "error_message": "暂不支持将 WAV 转换为 STL：当前已安装的转换插件不支持此格式组合，系统不会通过修改文件扩展名伪造结果。"
+    },
+    {
+      "case_id": "neg_missing_blender_fbx",
+      "source_file": "pro/sample.obj",
+      "source_format": "obj",
+      "target_format": "fbx",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0012,
+      "input_size_bytes": 9779,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "UNKNOWN_ERROR",
+      "error_message": "转换 OBJ ↔ FBX 需要本机安装外部 3D 引擎（Blender >= 3.6 或 Assimp >= 5.0）。当前系统未检测到 Blender 或 Assimp，系统不会伪造转换结果。请在「引擎与依赖管理」中查看安装指引。"
+    },
+    {
+      "case_id": "neg_missing_calibre_mobi",
+      "source_file": "pro/sample.epub",
+      "source_format": "epub",
+      "target_format": "mobi",
+      "expected_outcome": "expected_fail",
+      "engine_chain": [],
+      "status": "expected_blocked",
+      "elapsed_seconds": 0.0009,
+      "input_size_bytes": 2244,
+      "output_size_bytes": 0,
+      "quality_status": "not_run",
+      "quality_score": 0.0,
+      "quality_metrics": {},
+      "attribute_losses": [],
+      "warnings": [],
+      "error_code": "UNKNOWN_ERROR",
+      "error_message": "EPUB ↔ MOBI 需要本机安装 Calibre (ebook-convert)。当前系统未检测到 Calibre，请安装后重试（系统不会伪造转换结果）。"
+    }
+  ]
+}
